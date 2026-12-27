@@ -5,7 +5,7 @@ export default function Home(){return <>
 <h1>We turn young people's ideas into real businesses.</h1>
 <p>Your Idea In Reality — College of Applied Philosophy. Bring your idea to the research centre, discuss it, research it well, fund it through assurance, build the prototype, and return with its reality.</p>
 <Link className="btn" href="/ideas">Bring Your Idea</Link><Link className="btn secondary" href="/bank">Assurance Bank</Link><Link className="btn secondary" href="/discuss">Discuss Ideas</Link></div>
-<img className="logo" src="/logo.webp" alt="YIIR COAP philosophical college logo"/></section>
+<img className="logo" src="/logo-general.webp" alt="YIIR COAP general logo"/></section>
 <section><h2>One business, three arms</h2><div className="grid">
 <div className="card"><h3>🔎 Research Centre</h3><p><b>The eyes — central focus.</b> Every idea is questioned, studied and tested before money is put into it.</p><Link href="/research">Enter Research →</Link></div>
 <div className="card"><h3>🏦 Assurance Bank</h3><p><b>The heart.</b> People bring money to help fund researched ideas and are returned money with interest agreed at the office.</p><Link href="/bank">How the Bank Works →</Link></div>
