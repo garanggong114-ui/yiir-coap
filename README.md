@@ -1,7 +1,7 @@
 # YIIR COAP — Your Idea In Reality
 
 College of Applied Philosophy. Business web first: we turn young people's ideas into real businesses.
-Three arms: Research Centre (central), Assurance Bank, College training arm.
+Three arms: Research Centre (central), YIIR Bank, College training arm.
 
 ## Run on Windows (copy one step at a time)
 1. Unzip, open the `yiir-coap` folder in VS Code.

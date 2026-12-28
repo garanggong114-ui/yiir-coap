@@ -19,7 +19,7 @@ function submit(e){e.preventDefault(); if(!f.name.trim()||amt<=0){setMsg("Write 
  const acc={id:uid(),number:`YC-${f.currency}-${String(num).padStart(6,"0")}`,...f,amount:amt,rate,months,interest,status:"Opened — awaiting office confirmation",created:new Date().toISOString().slice(0,10),
  statement:[{date:new Date().toISOString().slice(0,10),text:"Account opened (office to confirm money received)",amount:0}]};
  const nd={...d,accounts:[acc,...d.accounts]};setD(nd);save(nd);setMsg(`Account ${acc.number} opened on this device. Bring money to the office and get a receipt to activate.`);}
-return <><h1>Assurance Bank</h1><p className="eyebrow">Idea Assurance Banking • The heart</p>
+return <><img src="/logo-general.webp" alt="YIIR Bank logo" style={{width:"min(220px,80%)",display:"block",margin:"auto",background:"#fff",borderRadius:"12px"}}/><h1>YIIR Bank</h1><p className="eyebrow">YIIR Bank — Idea Assurance Banking • The heart</p>
 <p>People bring money to help YIIR COAP fund researched ideas. Interest is added and money is returned with interest, as agreed at the office.</p>
 <p className="notice"><b>No real money moves on this page.</b> Money is received and returned through the office with a receipt. Individual accounts are private to the operator. Interest rates and terms are agreed at the office — this website does not promise a rate.</p>
 <div className="grid">{[["Assurance Savings","Bring money, fund ideas, return with agreed interest."],["Business Account","For idea-businesses receiving and repaying funding."],["Idea Account","Tracks funding given to one researched idea."]].map(([t,x])=><div className="card" key={t}><h3>{t}</h3><p>{x}</p></div>)}</div>
